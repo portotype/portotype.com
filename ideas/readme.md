@@ -1,28 +1,28 @@
 Current ideas by topic 
-1. High-quality software that can scale with small teams. [Game-quality Charts engine](2026-09-24-game-quality-charts-engine/readme.md), [The AI router](2026-09-30-AI-router/readme.md), [Link tracker](2022-06-11-link-tracker.md), [Full-stack Markdown](2022-03-01-full-stack-markdown.md), [All the Payments](2022-06-01-multi-country-payments-terminal/), [All-in files](2026-12-10-all-in-files/)
+1. High-quality software that can scale with small teams. [Game-quality Charts engine](2026-09-24-game-quality-charts-engine/), [The AI router](2026-09-30-AI-router/), [Link tracker](2022-06-11-link-tracker.md), [Full-stack Markdown](2022-03-01-full-stack-markdown.md), [All the Payments](2022-06-01-multi-country-payments-terminal/), [All-in files](2026-12-10-all-in-files/)
 .
 2. Delusional, world-conquering plays. [Data UPS](2025-03-06-www-message-queue.md).
-3. Hardware things. [Robots Distribution](2026-10-04-robot-distribution/readme.md), [ADS-B for Autonomous Vehicles](2026-10-04-ads-b/readme.md), [The underwater drone](2025-05-02-underwater-drone/readme.md), [Robots with Blinds](2026-10-04-robots-with-blinds/readme.md), [City sensors](2026-10-05-city-sensors/readme.md),  [Vinyl Killer](2026-10-05-vinyl-killer/readme.md).
+3. Hardware things. [Robots Distribution](2026-10-04-robot-distribution/), [ADS-B for Autonomous Vehicles](2026-10-04-ads-b/), [The underwater drone](2025-05-02-underwater-drone/), [Robots with Blinds](2026-10-04-robots-with-blinds/), [City sensors](2026-10-05-city-sensors/),  [Vinyl Killer](2026-10-05-vinyl-killer/).
 5. Simplification of bureaucracy. [Stripe Atlas for Europe](2022-06-14-stripe-atlas-for-europe/), [Minutes Register (Livro de Atas online)](2023-04-18-livro-de-atas-online).
-6. Content. [The Machine World in Data](2025-05-02-OWID-Machine-world/readme.md), [Diagram Podcast](2026-10-05-diagram-podcast/readme.md), [The software gym](2026-10-05-software-gym/readme.md).
+6. Content. [The Machine World in Data](2025-05-02-OWID-Machine-world/), [Diagram Podcast](2026-10-05-diagram-podcast/), [The software gym](2026-10-05-software-gym/).
 
 Ideas (2026, pending)
 - [All-in files](2026-12-10-all-in-files/)
-- [Game-quality Charts engine](2026-09-24-game-quality-charts-engine/readme.md)
-- [The AI router](2026-09-30-AI-router/readme.md)
-- [Robots Distribution](2026-10-04-robot-distribution/readme.md)
-- [ADS-B for Autobomous Vehicles](2026-10-04-ads-b/readme.md)
-- [City sensors](2026-10-05-city-sensors/readme.md)
-- [Robots with Blinds](2026-10-04-robots-with-blinds/readme.md)
-- [Vinyl Killer](2026-10-05-vinyl-killer/readme.md)
-- [Diagram Podcast](2026-10-05-diagram-podcast/readme.md)
-- [The software gym](2026-10-05-software-gym/readme.md)
+- [Game-quality Charts engine](2026-09-24-game-quality-charts-engine/)
+- [The AI router](2026-09-30-AI-router/)
+- [Robots Distribution](2026-10-04-robot-distribution/)
+- [ADS-B for Autobomous Vehicles](2026-10-04-ads-b/)
+- [City sensors](2026-10-05-city-sensors/)
+- [Robots with Blinds](2026-10-04-robots-with-blinds/)
+- [Vinyl Killer](2026-10-05-vinyl-killer/)
+- [Diagram Podcast](2026-10-05-diagram-podcast/)
+- [The software gym](2026-10-05-software-gym/)
   
 Ideas (2025)
-- [E-Learning like e-Health](2025-08-01-sword-learning/readme.md)
-- [Next-gen Work](2025-05-06-employment-in-the-age-of-the-internet)
-- 🖤 [The underwater drone](2025-05-02-underwater-drone/readme.md)
-- 🖤 [The Machine World in Data](2025-05-02-OWID-Machine-world/readme.md)
+- [E-Learning like e-Health](2025-08-01-sword-learning/)
+- [Next-gen Work](2025-05-06-employment-in-the-age-of-the-internet/)
+- 🖤 [The underwater drone](2025-05-02-underwater-drone/)
+- 🖤 [The Machine World in Data](2025-05-02-OWID-Machine-world/)
 - 🖤 [Data UPS](2025-03-06-www-message-queue.md)
 - [Intercom for subscriptions](2025-01-13-intercom-for-subscriptions.md)
 
